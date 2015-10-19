@@ -11,11 +11,11 @@ Welcome to the Bitcoin-OAuth2-providers wiki!
 ### Obtaining details for a provider
  `$details = $settings -> LoadDetails('Xapo');`
 
-### Obtaining an authorization URL
+### Obtaining authorization URL
 `$auth_url = $invoke -> getAuthorizationUrl($details);`
 >  returns code parameter for Xapo if successful
 
-### Obtaining an access token
+### Obtaining access token
 `$accesToken = $invoke -> getAccessToken($details, $_GET['code']);`
  > returns access token, refresh token and expirey time...
 
